@@ -9,5 +9,11 @@
   <Folder Name="/GettingStarted/">
     <Project Path="HelloWorld/HelloWorld.csproj" Id="64840034-6515-4f87-b4dc-a8fbb0305457" />
   </Folder>
+  <Folder Name="/Images/">
+    <Project Path="ProductCatalogue/ProductCatalogue.csproj" Id="faa75c25-95cd-4418-b3f4-a6149371086f" />
+  </Folder>
+  <Folder Name="/Invoices/">
+    <Project Path="InvoiceGenerator/InvoiceGenerator.csproj" Id="352d0ad9-1891-4071-9e7a-1f2eda797493" />
+  </Folder>
   <Project Path="Assets/Assets.csproj" Id="a064bd93-c0c3-4f38-a18a-e0abdb74c04b" />
 </Solution>
