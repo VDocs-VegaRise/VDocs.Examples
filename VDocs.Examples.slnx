@@ -15,5 +15,12 @@
   <Folder Name="/Invoices/">
     <Project Path="InvoiceGenerator/InvoiceGenerator.csproj" Id="352d0ad9-1891-4071-9e7a-1f2eda797493" />
   </Folder>
+  <Folder Name="/MailMerge/">
+    <Project Path="BulkMerge/BulkMerge.csproj" Id="4f5c33d8-c8d3-494d-8ceb-49340c2b7b67" />
+    <Project Path="MergeLetter/MergeLetter.csproj" Id="dab1dd75-a563-4563-b5e7-b432c12d8fb3" />
+  </Folder>
+  <Folder Name="/PDF/">
+    <Project Path="GeneratePdf/GeneratePdf.csproj" Id="49e5410b-14de-45c9-87cf-9ad8cf4904b7" />
+  </Folder>
   <Project Path="Assets/Assets.csproj" Id="a064bd93-c0c3-4f38-a18a-e0abdb74c04b" />
 </Solution>
