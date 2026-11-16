@@ -29,6 +29,7 @@ foreach (var order in orders)
     }
 
     doc.SaveAsPdf(ExampleOutput.PathFor($"confirmation-{order.OrderRef}.pdf"));
+    doc.SaveAsWord(ExampleOutput.PathFor($"confirmation-{order.OrderRef}.docx"));
 }
 // #endregion
 

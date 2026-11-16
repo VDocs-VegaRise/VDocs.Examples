@@ -22,5 +22,14 @@
   <Folder Name="/PDF/">
     <Project Path="GeneratePdf/GeneratePdf.csproj" Id="49e5410b-14de-45c9-87cf-9ad8cf4904b7" />
   </Folder>
+  <Folder Name="/Reports/">
+    <Project Path="QuarterlyReport/QuarterlyReport.csproj" Id="a3acbdd7-bc29-4aa8-baf7-a1fedbd38616" />
+  </Folder>
+  <Folder Name="/Tables/">
+    <Project Path="EmployeeDirectory/EmployeeDirectory.csproj" Id="2e89beb5-eef6-4758-a7dc-dd3fd34b9ad8" />
+  </Folder>
+  <Folder Name="/Word/">
+    <Project Path="WordWithoutOpenXml/WordWithoutOpenXml.csproj" Id="075f2534-b12e-4c63-b5b9-32e2be9435be" />
+  </Folder>
   <Project Path="Assets/Assets.csproj" Id="a064bd93-c0c3-4f38-a18a-e0abdb74c04b" />
 </Solution>

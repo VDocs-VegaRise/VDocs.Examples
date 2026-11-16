@@ -7,14 +7,14 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
-  <ItemGroup>
-    <PackageReference Include="VDocs" Version="0.0.8" />
-	<PackageReference Include="System.Text.Encoding.CodePages" Version="10.0.0" />
+	<ItemGroup>
+		<PackageReference Include="VDocs" Version="2026.11.2" />
+		<PackageReference Include="System.Text.Encoding.CodePages" Version="10.0.0" />
 
-  </ItemGroup>
+	</ItemGroup>
 
-  <ItemGroup>
-    <ProjectReference Include="..\Assets\Assets.csproj" />
-  </ItemGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\Assets\Assets.csproj" />
+	</ItemGroup>
 
 </Project>

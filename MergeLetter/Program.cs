@@ -26,4 +26,6 @@ foreach (var paragraph in doc.Paragraphs)
 }
 
 doc.SaveAsWord(ExampleOutput.PathFor("confirmation.docx"));
+
+doc.SaveAsPdf(ExampleOutput.PathFor("confirmation.pdf"));
 // #endregion
