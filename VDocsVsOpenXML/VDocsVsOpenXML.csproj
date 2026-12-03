@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<Optimize>true</Optimize>
+	</PropertyGroup>
+	<ItemGroup>
+		<!-- VDocs commercial package -->
+		<PackageReference Include="VDocs" Version="2026.11.2" />
+		<!-- Microsoft OpenXML SDK for comparison -->
+		<PackageReference Include="DocumentFormat.OpenXml" Version="3.1.0" />
+	</ItemGroup>
+</Project>

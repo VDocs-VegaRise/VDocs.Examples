@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Benchmark/">
+    <Project Path="VDocsVsOpenXML/VDocsVsOpenXML.csproj" Id="7d623f2d-44bc-4938-8520-24b8d7eaf67b" />
+  </Folder>
   <Folder Name="/ConvertAndExport/">
     <Project Path="DocumentsExport/DocumentExport.csproj" />
   </Folder>
